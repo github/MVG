@@ -1,10 +1,10 @@
-# Charter for the [FIXME] Organization
+# Charter for the Review Bench Organization
 
-This is the organizational charter for the [FIXME] Organization (the "Organization"). By adding their name to the [Steering Committee.md file](./STEERING-COMMITTEE.md), Steering Committee members agree as follows.
+This is the organizational charter for the Review Bench Organization (the "Organization"). By adding their name to the [Steering Committee.md file](./STEERING-COMMITTEE.md), Steering Committee members agree as follows.
 
 ## 1. Mission
 
-[Set out mission of the Organization].
+Develop and maintain a reproducible, open benchmark for evaluating AI code review systems against real-world pull requests.
 
 ## 2. Steering Committee
 

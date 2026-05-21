@@ -4,8 +4,10 @@ This document lists the members of the Organization's Steering Committee. Voting
 
 | **NAME** | **Handle** | **Affiliated Organization** |
 | --- | --- | --- |
-| [Steering Committee Member] | [handle ] | [affiliation] |
-|  ... | ... | ... |
+| Anoop Kotha | @anoop-oai | OpenAI |
+| David Apirian | @dapirian | GitHub |
+| Eddie O'Neil | @ekoneil | GitHub |
+| Eric Filipowicz | @efilipowicz-oai | OpenAI |
 
 ---
 Part of MVG-0.1-beta.

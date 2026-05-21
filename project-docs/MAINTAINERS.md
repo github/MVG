@@ -4,8 +4,12 @@ This document lists the Maintainers of the Project. Maintainers may be added onc
 
 | **NAME** | **Organization** |
 | --- | --- |
-| Maintainer 1 | |
-| Maintainer 2 | |
+| Anoop Kotha | OpenAI |
+| David Apirian | GitHub |
+| Eddie O'Neil | GitHub |
+| Eric Filipowicz | OpenAI |
+| James Wang | GitHub |
+| Shengyu Fu | GitHub |
 
 ---
 Part of MVG-0.1-beta.
